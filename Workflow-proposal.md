@@ -24,11 +24,11 @@ The tibble object `base_specs` then contains the combined inputs of settings cha
 
 3. Select some scenarios to be run   
 
-This creates a tibble `mse_setup` for the chosen scenarios.
+This creates a tibble `mse_setup` for the chosen scenarios.  
 ![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_setup1.png)
 
 4. Modify the base input list based on the chosen scenarios. 
 
-Adjusts the `mse_setup` object.
+Adjusts the `mse_setup` object.  
 ![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_setup2.png)
 
