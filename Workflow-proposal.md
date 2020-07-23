@@ -13,11 +13,11 @@ base_input <- get_base_input()
 2. Reading in scenario specifications that will modify the base input settings.
 
 Currently set up through a series of `.csv` files that contain tables for the settings. Potential downsides of this approach are that a) entries need to be made across inputs for all scenarios (i.e. even if a particular scenario has no change, there needs to be a blank column), and b) entries that are not scalars need their own files in addition to a specification setting (example shown is the time series of F, where `base-scenarios.csv` details the ID of a F vector, and `base_f_vecs.csv` contains the vectors). This 'messiness' is mitigated once the scenario setting tables are created in R through the use of list columns.  
-[An alternative approach would be to specify the scenarios entirely using R code that details the list object for each scenario. This would be less user-friendly]. 
-Scenario specification files:
-`base-scenarios.csv` : contains settings for the Operating Model during the base period.  
-`base_f_vecs.csv` : time series of fully selected Fishing Mortality for the base period.  
-`proj-scenarios.csv` : contains settings for the projection period, which could include how frequent asssessments are conducted, and which Index-based method is to be used (possibly a separate lookup could allow for providing the different types of settings for each IBM).  
+[An alternative approach would be to specify the scenarios entirely using R code that details the list object for each scenario. This would be less user-friendly].  
+Scenario specification files:  
+* `base-scenarios.csv` : contains settings for the Operating Model during the base period.  
+* `base_f_vecs.csv` : time series of fully selected Fishing Mortality for the base period.  
+* `proj-scenarios.csv` : contains settings for the projection period, which could include how frequent assessments are conducted, and which Index-based method is to be used (possibly a separate lookup could allow for providing the different types of settings for each IBM).  
 
 The tibble object `base_specs` then contains the combined inputs of settings for the base period.  
 ![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/base_specs.png)
