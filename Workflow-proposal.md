@@ -38,5 +38,33 @@ Creates a `mse_sim_setup` tibble that has  1 row for each realization of each sc
 ![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_sim_setup1.png). 
 
 
+6. run the MSE over each row of the mse_sim_setup
+
+uses `furrr::pmap` to perform the MSE projection of base+projection period for each row of the `mse_sim_setup`
+saves last instance of wham object (which has the full history), and will save each application of the relevant index-based method
+creates `mse_output` object
+
+7. then can save the resulting object
+
+----
+
+following are post-processing:
+
+8. Pull out some parts of the output object. 
+
+9. Calculate some performance metrics for each row of the output object.  
+
+e.g.  take out OM SSB and compare to the reference points in the wham object, 
+and run `get_ssb_metrics` to calculate the SSB performance metrics.  
+
+`mse_results` is now a tibble containing the results, and vectors of the OM SSB, and a list of SSB performance metrics (fudging using SSBlim as SSBMSY for this demo)
+
+10. Pull out the metrics of interest and summarize them
+
+e.g. ssb metrics in `ssb_results` object
+
+Then can summarize across simulations by scenario, 
+e.f. `ssb_summary` contains quantiles of performance metric distributions by scenario
+
 
 
