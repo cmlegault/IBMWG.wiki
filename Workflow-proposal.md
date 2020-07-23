@@ -19,6 +19,16 @@ Scenario specification files:
 * `base_f_vecs.csv` : time series of fully selected Fishing Mortality for the base period.  
 * `proj-scenarios.csv` : contains settings for the projection period, which could include how frequent assessments are conducted, and which Index-based method is to be used (possibly a separate lookup could allow for providing the different types of settings for each IBM).  
 
-The tibble object `base_specs` then contains the combined inputs of settings for the base period.  
+The tibble object `base_specs` then contains the combined inputs of settings changes for the base period.  
 ![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/base_specs.png)
+
+3. Select some scenarios to be run   
+
+This creates a tibble `mse_setup` for the chosen scenarios.
+![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_setup1.png)
+
+4. Modify the base input list based on the chosen scenarios. 
+
+Adjusts the `mse_setup` object.
+![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_setup2.png)
 
