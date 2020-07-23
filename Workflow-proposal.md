@@ -32,3 +32,11 @@ This creates a tibble `mse_setup` for the chosen scenarios.
 Adjusts the `mse_setup` object.  
 ![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_setup2.png)
 
+5. Create inputs for each reealization of each scenario
+
+Creates a `mse_sim_setup` tibble that has  1 row for each realization of each scenario (unique seeds for each realization, same seeds across scenarios). 
+![example of base_specifications tibble](https://github.com/cmlegault/IBMWG/blob/master/demonstrations/gavin/img/mse_sim_setup1.png). 
+
+
+
+
