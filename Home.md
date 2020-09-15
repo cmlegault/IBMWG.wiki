@@ -17,18 +17,20 @@ write_to_google = TRUE or FALSE to determine whether to automatically write the 
 ### Under the Hood
 
 So how did we get to the point where a single function call can conduct a number of simulations and keep us from repeating or missing runs? Teamwork! There are a series of codes that were run to set up the scenarios and control files for these simulations. 
-rseed_list created the 1000 random seeds used for the 1000 realizations in each scenario
-design_matrix created the 224 factorial scenarios (and will eventually also create all the one offs)
-setup_scenarios created the 3 rds files in the settings directory that keep track of all the scenarios that are needed and which have already been run
+* rseed_list created the 1000 random seeds used for the 1000 realizations in each scenario
+* design_matrix created the 224 factorial scenarios (and will eventually also create all the one offs)
+* setup_scenarios created the 3 rds files in the settings directory that keep track of all the scenarios that are needed and which have already been run
+
 WHAM is the R package used as the operating model to simulate the data according to each scenario's specifications, a lot of prior work was needed using this package to define the simulations to achieve the desired Mohn's rho for SSB for each retrospective source and other settings
+
 There are a number of files sourced by do_mse.R that allow easy definition of each scenario and calculation of desired metrics:
-base_input defines the all the basic biological and fishery characteristics used in the simulations
-change_input allows easy access to all the scenario combinations
-IBM_options sets the defaults for all the index based methods
-performance_metrics collects the summary statistics of interest (catch, SSB, and F mainly) that will be used to compare the different IBMs
-summarize_results is used after the runs are completed
-wham_mse_functions contains the code for all the index based methods
-wham_retro_functions contains the code needed to create the different sources of retrospective patterns
+* base_input defines the all the basic biological and fishery characteristics used in the simulations
+* change_input allows easy access to all the scenario combinations
+* IBM_options sets the defaults for all the index based methods
+* performance_metrics collects the summary statistics of interest (catch, SSB, and F mainly) that will be used to compare the different IBMs
+* summarize_results is used after the runs are completed
+* wham_mse_functions contains the code for all the index based methods
+* wham_retro_functions contains the code needed to create the different sources of retrospective patterns
 
 ### File structure for this site
 This section describes how to find files or place new files on the GitHub repository. If you clone the project, you should see these folders and files on your computer.
