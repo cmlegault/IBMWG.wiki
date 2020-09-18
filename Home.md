@@ -8,9 +8,9 @@ To conduct some simulations, you first need to copy the files from the GitHub re
 You'll next want to install the latest version of wham using `devtools::install_github("timjmiller/wham", dependencies=TRUE)`. Note wham has a lot of package dependencies and you'll need to install all of them. This may take a while.
 
 Once you have the files on your computer and the latest version of wham installed, you're ready to start running simulations. In R you need to open the do_mse.R file and run the code there. This will prepare you to be able to conduct the actual simulations. Once you've run the code in do_mse.R, you are ready to conduct some simulations. To do so, you simply need to provide three arguments to the do_mse function:  
-nsim = the number of simulations you would like to run (an integer greater than zero)
-user = your initials (just for tracking purposes)
-write_to_google = TRUE or FALSE to determine whether to automatically write the output to the Google Drive, if you select FALSE you need to do so by hand  
+* nsim = the number of simulations you would like to run (an integer greater than zero)
+* user = your initials (just for tracking purposes)
+* write_to_google = TRUE or FALSE to determine whether to automatically write the output to the Google Drive, if you select FALSE you need to do so by hand  
 
 [[note: I could use some help here with directions for how to do this]]  
 
