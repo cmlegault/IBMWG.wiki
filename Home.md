@@ -5,7 +5,9 @@ The Index Based Methods Working Group is using this webpage to help guide the de
 
 To conduct some simulations, you first need to copy the files from the GitHub repository to your computer. The file structure is assumed within the calls, so you need to have the R code in the code directory, the input and tracking files in the settings directory, and have available an output directory to save the results. This is most easily accomplished by cloning the repository.
 
-Once you have the files on your computer. In R you need to open the do_mse.R file and run the code there. This will prepare you to be able to conduct the actual simulations. Once you've run the code in do_mse.R, you are ready to conduct some simulations. To do so, you simply need to provide three arguments to the do_mse function:  
+You'll next want to install the latest version of wham using 'devtools::install_github("timjmiller/wham", dependencies=TRUE)'. Note wham has a lot of package dependencies and you'll need to install all of them. This may take a while.
+
+Once you have the files on your computer and the latest version of wham installed, you're ready to start running simulations. In R you need to open the do_mse.R file and run the code there. This will prepare you to be able to conduct the actual simulations. Once you've run the code in do_mse.R, you are ready to conduct some simulations. To do so, you simply need to provide three arguments to the do_mse function:  
 nsim = the number of simulations you would like to run (an integer greater than zero)
 user = your initials (just for tracking purposes)
 write_to_google = TRUE or FALSE to determine whether to automatically write the output to the Google Drive, if you select FALSE you need to do so by hand  
