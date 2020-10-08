@@ -17,7 +17,9 @@ Note that it is best _NOT_ to run the call to `do_mse()` from `do_mse.R` itself.
 @gavinfay has created a `run_script.R` in the root folder of the repo that can be used to run simulations from the command line.  
 There isn't a need to change the script for the user and simulation numbers, but currently this is hardwired to set `write_to_google = FALSE`.  
 This can be run at the command line by typing something like:  
-`$ Rscript run_script.R 10 GF`. 
+
+`$ Rscript run_script.R 10 GF`  
+ 
 This will run 10 simulations for user "GF".  
 
 
