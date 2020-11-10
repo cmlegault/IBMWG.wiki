@@ -52,11 +52,13 @@ This section describes how to find files or place new files on the GitHub reposi
 
 * **demonstrations**: contains a number of sub-folders with code from working group members to demonstrate specific features of local data or simulation approaches
 
-* **output**: where tibbles of runs will be stored
+* **output**: where tibbles of runs will be stored, note due to the large size of the files, they are not stored on GitHub. Instead they are stored in a Google Drive folder (approximately 300 GB total).
 
 * **plots**: all the nice figures summarizing either individual runs or comparing scenarios
 
+* **results**: files containing performance metrics from all runs separated by base, scaa, and noretro situations. Note the raw base files are cleaned to remove duplicate runs. Two database files for each set show the filename and path as well as the scenario and simulations run to allow back tracking of specific simulations.
+
 * **settings**: files used to define different scenarios to be run, contains biological, fishery, and uncertainty parameters that create the base period of a simulation
 
-
+* **tables_figs**: just what the name suggests, uses final cleaned data
 
